@@ -1,0 +1,11 @@
+
+#include 
+using namespace std;
+
+int main()
+{
+    int a = 7; // kiritilgan son
+    int b = a / 3; // a ni 3ga bo'lib butun qismini b ga joylash
+    cout<<b; // konsolga chiqarish
+
+}
